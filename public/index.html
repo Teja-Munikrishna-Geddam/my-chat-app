@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teja's Chatting App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Join screen -->
+    <div id="join-screen" class="login-chat active">
+      <div class="form">
+        <h2>Join Chat</h2>
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter your name" />
+        <button type="button" id="join-user">Join</button>
+      </div>
+    </div>
+
+    <!-- Chat screen -->
+    <div id="chat-screen" class="join-chat">
+      <div class="chat-page">
+        <div class="header">
+          <h2>Chatting App</h2>
+          <button id="exit-chat" type="button">Exit</button>
+        </div>
+
+        <main class="chat-screen">
+          <div class="messages"><!-- Messages will render here --></div>
+        </main>
+
+        <div class="typing-chats">
+          <input type="text" id="message-input" placeholder="Type a message..." />
+          <button type="button" id="send-message">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Socket.IO client served by server -->
+  <script src="/socket.io/socket.io.js"></script>
+  <!-- Your client app logic -->
+  <script src="code.js"></script>
+</body>
+</html>
